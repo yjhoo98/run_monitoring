@@ -1,0 +1,14 @@
+# Node
+node_modules/
+npm-debug.log*
+
+# Ansible
+*.retry
+*.pem
+
+# Docker
+**/prometheus_data/
+**/grafana_data/
+
+# OS
+.DS_Store
